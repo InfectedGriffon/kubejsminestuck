@@ -11,9 +11,9 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 
 @SuppressWarnings("unused")
 public class AlchemyEventJS implements KubeLevelEvent {
-    final AlchemyEvent event;
+    final AlchemyEvent.Post event;
 
-    public AlchemyEventJS(AlchemyEvent event) {
+    public AlchemyEventJS(AlchemyEvent.Post event) {
         this.event = event;
     }
 
