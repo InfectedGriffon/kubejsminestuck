@@ -97,7 +97,7 @@ Adds Minestuck support for KubeJS, including recipes, custom grist types, and sb
 [[dependencies.kubejsminestuck]]
 modId="minestuck"
 type="required"
-versionRange="[1.14.0.0,)"
+versionRange="[1.14.2.0,)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.kubejsminestuck]]
